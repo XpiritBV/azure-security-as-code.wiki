@@ -4,7 +4,7 @@ This repository was initiated and created by:
 
 | | | 
 | --- | --- |
-| ![](./img/geert.jpg) | ![](./img/rene.jpg) |
+| ![](./img/Geert.jpg) | ![](./img/Rene.jpg) |
 | [Geert van der Cruijsen](https://www.xpirit.com/xpiriter/geert-van-der-cruijsen/) | [Rene van Osnabrugge](https://www.xpirit.com/xpiriter/rene-van-osnabrugge/) |
 
 
