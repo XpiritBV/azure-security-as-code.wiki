@@ -4,11 +4,11 @@ Azure Security as Code is a set of scripts to define your azure security governa
 This library is created in a modular fashion where each module will deliver the functionality for security governance of a specific Azure resource type
 
 ## Table of Contents ##
-[Getting Started](GettingStarted.md)  
-[Resource Groups](ResourceGroups.md)  
-[Security Groups](SecurityGroups.md)  
-[Azure SQL Servers and Databases](SQLServer.md)  
-[Keyvault](Keyvault.md)  
+[Getting Started](GettingStarted)  
+[Resource Groups](ResourceGroups)  
+[Security Groups](SecurityGroups)  
+[Azure SQL Servers and Databases](SQLServer)  
+[Keyvault](Keyvault)  
 
 # Sponsored by
 
