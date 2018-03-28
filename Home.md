@@ -16,7 +16,7 @@ Our big thanks and gratefulness go out to our sponsors !
 
 |    |   |    |
 |---:|---:|---:|
-| ![Maersk](./img/maersklogo.png) | ![Tiger Team @ Maersk](./img/Tigers.png) | ![Xpirit](./img/xpirit.png) |
+| ![Maersk](./img/maersklogo.png) | ![Tiger Team @ Maersk](./img/tigers.png) | ![Xpirit](./img/xpirit.png) |
 
 
 ### Future Azure resource types on backlog
