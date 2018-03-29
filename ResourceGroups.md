@@ -7,13 +7,8 @@ This enables you to manage a large number of resource groups
 
 ## Getting started with the Module ##
 
-To get started using the module, import the module or reference the powershell script
-
-```powershell
-install-module Asac-Resourcegroups
-or
-. ./ResourceGroup-Module.ps1
-```
+To get started using the module, import the module or reference the powershell script as described in the getting started 
+[Getting Started](GettingStarted)  
 
 ## Methods ##
 
