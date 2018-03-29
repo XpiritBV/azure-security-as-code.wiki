@@ -29,20 +29,15 @@ If you have preferences on other resource types let us known in the issues.
 # Quickstart
 
 ### Prerequisites
-* install yaml module needed to generate yaml outputs
+* install Powershell Module
 ```powershell
-Install-Module powershell-yaml
+Install-Module Azure-SecurityAsCode
 ```
 
 * Login with Azure CLI and select your subscription
 
 ```powershell
 az login
-```
-* import powershell script
-
-```powershell
-. .\resourcegroups-module.ps1
 ```
 
 * Run 1 resource group or all
