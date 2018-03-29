@@ -14,7 +14,7 @@ To run the scripts on your local PC you need to perform the following steps
 * install yaml module needed to generate yaml outputs
 
 ```powershell
-Install-Module powershell-yaml
+Install-Module Azure-SecurityAsCode
 ```
 
 * Login with Azure CLI and select your subscription
@@ -22,11 +22,6 @@ Install-Module powershell-yaml
 ```powershell
 az login
 az account set --subscription <name or id>
-```
-* import powershell script / install powershell module
-
-```powershell
-. .\resourcegroups-module.ps1
 ```
 
 ## Run the scripts in the Docker container ##
