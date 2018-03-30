@@ -7,7 +7,7 @@ We chose this approach because the Azure CLI is both Cross-Platform and highly m
 We have built the Powershell in such a way so that it can run on Powershell Core. This enables you to run al scripts on Linux, Mac and Windows. 
 For your convenience we also created a Docker Container that has the Azure CLI and Powershell Core installed. 
 
-## Running the scriptson your local PC ##
+## Running the scripts on your local PC ##
 
 To run the scripts on your local PC you need to perform the following steps
 
@@ -22,6 +22,11 @@ Install-Module Azure-SecurityAsCode
 ```powershell
 az login
 az account set --subscription <name or id>
+```
+Check all the cmdlets you can use
+
+```powershell
+Get-Command -Module Azure-SecurityAsCode
 ```
 
 ## Run the scripts in the Docker container ##
