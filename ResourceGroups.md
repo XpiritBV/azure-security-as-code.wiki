@@ -53,11 +53,11 @@ This will generate a structure like
         * rg.rgpexample2.yml
 
 ```powershell
-Get-Asac-ResourceGroup -resourcegroupname rgpexample -outputpath ./subscriptionname
+Get-Asac-ResourceGroup -resourcegroup rgpexample -outputpath ./subscriptionname
 ```
 
 ```powershell
-Process-Asac-ResourceGroup -resourcegroupname rgpexample -basepath ./subscriptionname
+Process-Asac-ResourceGroup -resourcegroup rgpexample -basepath ./subscriptionname
 ```
 
 This will look for the folder structure and find the file rg/rg.rgpexample.yml
